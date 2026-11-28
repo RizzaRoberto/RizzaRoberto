@@ -1,8 +1,11 @@
 ### Hi there 👋, I'm Roberto Rizza
+:scroll: I have a master's degree in Data Science.
 
-:scroll: I have a degree in computer science.
+:mortar_board: I'm a PhD Candidate in Computer Science at the University of Catania.
 
-:computer: I am doing a master's degree in data science.
+:video_game: I work on AI, serious games and 2D/3D graphics for cultural heritage.
+
+:globe_with_meridians: Explore my portfolio: https://rizzaroberto.github.io
 
 
 <!--
